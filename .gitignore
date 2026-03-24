@@ -1,0 +1,13 @@
+content/TextRefiner/TextRefiner_archive.zip
+content/TextRefiner/output/
+**/*.zip
+**/*.tar.gz
+**/*.tgz
+**/*.pth.tar*
+content/datasets/__MACOSX/
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
